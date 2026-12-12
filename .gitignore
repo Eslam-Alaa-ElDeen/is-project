@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Generated TypeScript output
+dist/
+
+# Environment files and secrets
+.env
+.env.*
+*.env
+server/src/config/.env.*
+
+# Local logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Coverage and test output
+coverage/
+.nyc_output/
